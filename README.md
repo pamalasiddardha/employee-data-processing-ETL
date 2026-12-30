@@ -52,7 +52,9 @@ employee-data-processing-etl/
 │   └── department_summary.json
 │
 ├── main.py
+├── requirements.txt
 └── README.md
+
 ```
 
 ## How to Run
