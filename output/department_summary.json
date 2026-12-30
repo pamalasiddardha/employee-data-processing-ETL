@@ -1,0 +1,32 @@
+[
+    {
+        "department": "Finance",
+        "total_annual_payroll": 1500000,
+        "employee_count": 2,
+        "average_annual_salary": 750000.0
+    },
+    {
+        "department": "HR",
+        "total_annual_payroll": 660000,
+        "employee_count": 1,
+        "average_annual_salary": 660000.0
+    },
+    {
+        "department": "IT",
+        "total_annual_payroll": 1020000,
+        "employee_count": 2,
+        "average_annual_salary": 510000.0
+    },
+    {
+        "department": "Not Assigned",
+        "total_annual_payroll": 540000,
+        "employee_count": 1,
+        "average_annual_salary": 540000.0
+    },
+    {
+        "department": "Sales",
+        "total_annual_payroll": 840000,
+        "employee_count": 2,
+        "average_annual_salary": 420000.0
+    }
+]
